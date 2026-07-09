@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Aarav Mehta",
+    "college": "Indian Institute of Technology, Bombay",
+    "skills": ["Python", "FastAPI", "React", "Docker", "PostgreSQL"],
+    "interests": ["Web Development", "AI/ML Integrations", "Hackathons", "DevOps"],
+    "experience": "Built a microservices-based student portal during a summer internship. Active open-source contributor.",
+    "github": "https://github.com/aaravmehta",
+    "bio": "Passionate full-stack developer who loves building scalable web applications and collaborating on open-source projects."
+  },
+  {
+    "name": "Priya Sharma",
+    "college": "Delhi Technological University",
+    "skills": ["Python", "PyTorch", "Hugging Face", "Scikit-Learn", "SQL"],
+    "interests": ["Natural Language Processing", "Computer Vision", "Generative AI", "Research"],
+    "experience": "Published a paper on low-resource machine translation. Completed an ML research internship at a top AI lab.",
+    "github": "https://github.com/priyasharma-ai",
+    "bio": "AI enthusiast and researcher focusing on NLP and Large Language Models. Eager to apply AI to real-world problems."
+  },
+  {
+    "name": "Rohan Das",
+    "college": "Birla Institute of Technology and Science, Pilani",
+    "skills": ["JavaScript", "React", "Tailwind CSS", "Figma", "Node.js"],
+    "interests": ["UI/UX Design", "Frontend Engineering", "Product Management", "SaaS"],
+    "experience": "Designed and developed the frontend for a food delivery startup. Created three UI design libraries in Figma.",
+    "github": "https://github.com/rohandas-design",
+    "bio": "Frontend developer and UI designer dedicated to crafting beautiful, intuitive, and accessible user experiences."
+  },
+  {
+    "name": "Ananya Sen",
+    "college": "Netaji Subhash University of Technology",
+    "skills": ["Go", "Python", "Kubernetes", "Redis", "Kafka", "AWS"],
+    "interests": ["Distributed Systems", "Cloud Computing", "Backend Architecture", "System Design"],
+    "experience": "Optimized database queries and API response times by 40% at a fintech startup. Managed Kubernetes clusters.",
+    "github": "https://github.com/ananyasen-cloud",
+    "bio": "Cloud-native enthusiast focusing on backend scalability, system design, and building high-performance APIs."
+  },
+  {
+    "name": "Kabir Malhotra",
+    "college": "Vellore Institute of Technology",
+    "skills": ["Flutter", "Dart", "Swift", "Firebase", "Node.js"],
+    "interests": ["Mobile Apps", "Fintech", "Cross-Platform Development", "Startups"],
+    "experience": "Developed and launched an expense-tracking Flutter app on Google Play Store with 5k+ active downloads.",
+    "github": "https://github.com/kabirmalhotra",
+    "bio": "Mobile app developer who enjoys creating smooth cross-platform applications and exploring novel UX paradigms."
+  }
+]
